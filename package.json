@@ -1,0 +1,15 @@
+{
+  "name": "demo-testcontainers-logs",
+  "version": "1.0.0",
+  "description": "A demo project for a Testcontainers issue",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npm ci && DEBUG='testcontainers*' node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "testcontainers": "^11.0.3"
+  }
+}
